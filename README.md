@@ -27,7 +27,34 @@ My interests include software development, databases, computational biology, and
 
 ---
 
-## 🌷 featured project
+## 🌷 featured projects
+
+### Character Studio
+
+A local AI character creation and chat application built with Python and Gradio, allowing users to create, customize, and interact with persistent AI characters.
+
+**Built with:**
+
+`Python` `Gradio` `SQLite` `Ollama` `Stable Diffusion`
+
+<details>
+<summary>🌸 project details</summary>
+
+<br>
+
+The application combines local language and image generation models with a custom web interface for creating and chatting with AI characters.
+
+* 🎀𓂃 ࣪˖ Custom character creation with personality, appearance, and lore
+* 🎀𓂃 ࣪˖ AI-generated character avatars
+* 🎀𓂃 ࣪˖ Persistent character conversations and memory
+* 🎀𓂃 ࣪˖ Local SQLite database for saving characters and chat history
+* 🎀𓂃 ࣪˖ Random character generation and customizable greetings
+
+</details>
+
+**→ [View Character Studio](https://github.com/maheen-001/CharacterStudio)**
+
+---
 
 ### CRISPR gRNA Designer
 
@@ -37,28 +64,18 @@ A web application for identifying and evaluating candidate CRISPR guide RNAs (gR
 
 `Python` `Flask` `HTML/CSS` `JavaScript`
 
+<details>
+<summary>🌸 project details</summary>
+
 <br>
+
+The application identifies and evaluates candidate guide RNAs for multiple CRISPR enzymes using sequence-based scoring criteria.
 
 * 🎀𓂃 ࣪˖ gRNA identification from DNA sequences
-* 🎀𓂃 ࣪˖ Support for different CRISPR enzymes and PAM patterns
-* 🎀𓂃 ࣪˖ Guide scoring and classification
-* 🎀𓂃 ࣪˖ CSV and PDF export
-* 🎀𓂃 ࣪˖ Web-based interface for exploring candidate guides
-
-<details>
-<summary>🌸 technical details</summary>
-
-<br>
-
-The application supports multiple Cas enzymes, including SpCas9, SaCas9, and Cas12a, with enzyme-specific guide lengths and PAM patterns.
-
-Candidate guides are evaluated using factors including:
-
-* 🎀𓂃 ࣪˖ GC content
-* 🎀𓂃 ࣪˖ Position within the target sequence
-* 🎀𓂃 ࣪˖ Repetitive sequences
-* 🎀𓂃 ࣪˖ PAM classification
-* 🎀𓂃 ࣪˖ Potential off-target effects
+* 🎀𓂃 ࣪˖ Support for SpCas9, SaCas9, and Cas12a
+* 🎀𓂃 ࣪˖ Guide scoring based on sequence characteristics
+* 🎀𓂃 ࣪˖ PAM and repetitive sequence analysis
+* 🎀𓂃 ࣪˖ CSV and PDF export of candidate guides
 
 </details>
 
@@ -130,6 +147,9 @@ The application was developed as an Android project, focusing on event creation 
 
 ![Git](https://img.shields.io/badge/Git-d98fa3?style=flat-square\&logo=git\&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-d98fa3?style=flat-square\&logo=github\&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-d98fa3?style=flat-square\&logo=flask\&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-d98fa3?style=flat-square\&logo=gradio\&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-d98fa3?style=flat-square\&logo=sqlite\&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-d98fa3?style=flat-square\&logo=mongodb\&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-d98fa3?style=flat-square\&logo=androidstudio\&logoColor=white)
 
