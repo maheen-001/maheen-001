@@ -130,6 +130,34 @@ The application was developed as an Android project, focusing on event creation 
 
 **→ [View the Android Event App](https://github.com/maheen-001/Syzygy-Event-App)**
 
+### Heap Go Solver — Minimax Search
+
+A Python-based game-playing agent developed using adversarial search techniques for CMPUT 455.
+
+**Built with:**
+
+`Python` `Negamax` `Alpha-Beta Pruning`
+
+- 🎀𓂃 ࣪˖ Adversarial search with score-based evaluation
+- 🎀𓂃 ࣪˖ Alpha-beta pruning and move ordering
+- 🎀𓂃 ࣪˖ Transposition tables for more efficient search
+
+**→ [View Heap Go Solver](https://github.com/maheen-001/cmput-455-heap-go-solver)**
+
+### Heap Go — Simulation-Based Player
+
+A Python implementation exploring simulation-based decision-making and probabilistic move selection for CMPUT 455.
+
+**Built with:**
+
+`Python` `Monte Carlo Simulations` `Probability`
+
+- 🎀𓂃 ࣪˖ Randomized game simulations
+- 🎀𓂃 ࣪˖ Probabilistic move-selection policies
+- 🎀𓂃 ࣪˖ Efficient game-state tracking using lookup tables
+
+**→ [View Heap Go Simulations](https://github.com/maheen-001/cmput-455-heapgo-simulations)**
+
 ---
 
 ## 🌷 technologies
