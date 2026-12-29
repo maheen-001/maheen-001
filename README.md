@@ -12,7 +12,7 @@
 
 ## 🌷 about me
 
-Hi! I'm a Computing Science student at the University of Alberta interested in software development, data, and bioinformatics. I am also completing a co-op with Health Shared Services as a Data Analyst & Project Assistant!
+Hi! I'm a Computing Science student at the University of Alberta interested in software development, data, and bioinformatics. I am also completing an 8 month co-op with Health Shared Services as a Data Analyst & Project Assistant!
 
 I enjoy building projects that combine programming with real-world applications, and am currently exploring software engineering, databases, and computational biology.
 
@@ -191,7 +191,7 @@ A Python implementation exploring simulation-based decision-making and probabili
 
 🎀𓂃 ࣪˖ Building software projects across web, databases, and mobile development
 
-🎀𓂃 ࣪˖ Completing a co-op with Health Shared Services as a Data Analyst & Project Assistant
+🎀𓂃 ࣪˖ Working at Health Shared Services
 
 ---
 
