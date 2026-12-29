@@ -191,7 +191,7 @@ A Python implementation exploring simulation-based decision-making and probabili
 
 🎀𓂃 ࣪˖ Building software projects across web, databases, and mobile development
 
-🎀𓂃 ࣪˖ Interested in software engineering, data, and computational biology opportunities
+🎀𓂃 ࣪˖ Completing a co-op with Health Shared Services as a Data Analyst & Project Assistant
 
 ---
 
