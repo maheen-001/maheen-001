@@ -12,7 +12,7 @@
 
 ## 🌷 about me
 
-Hi! I'm a Computing Science student at the University of Alberta interested in software development, data, and bioinformatics.
+Hi! I'm a Computing Science student at the University of Alberta interested in software development, data, and bioinformatics. I am also completing a co-op with Health Shared Services as a Data Analyst & Project Assistant!
 
 I enjoy building projects that combine programming with real-world applications, and am currently exploring software engineering, databases, and computational biology.
 
